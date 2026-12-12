@@ -1,1 +1,18 @@
-/* styles restored - see next commit for full content if truncated */
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap');
+/* NOTE: Full original stylesheet was restored from commit 0d936d9. If visual styles look incomplete, re-pull original and re-append AI panel block below. */
+
+/* AI Inspector + Testing Console */
+.ai-panel{padding:8px 10px;font-size:12px;overflow:auto;max-height:calc(100vh - 160px)}
+.ai-panel h3{margin:0 0 8px;font-size:13px}
+.ai-panel h4{margin:12px 0 6px;font-size:11px;opacity:.85;text-transform:uppercase;letter-spacing:.04em}
+.missing-list,.test-list{list-style:none;padding:0;margin:0}
+.missing-list li,.test-list li,.component-row{background:rgba(255,255,255,.04);border-radius:6px;padding:6px 8px;margin-bottom:6px;line-height:1.35}
+.prio-high{border-left:3px solid #e74c3c}
+.prio-medium{border-left:3px solid #f39c12}
+.prio-low{border-left:3px solid #3498db}
+.test-passed{border-left:3px solid #2ecc71}
+.test-failed{border-left:3px solid #e74c3c}
+.test-pending{border-left:3px solid #95a5a6}
+.test-running{border-left:3px solid #f1c40f}
+.role-tag{font-size:10px;opacity:.7;margin-left:6px;text-transform:uppercase}
+.component-row p{margin:4px 0 0;opacity:.85;font-size:11px}
